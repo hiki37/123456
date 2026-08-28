@@ -1,0 +1,12 @@
+{
+  "name": "my-awesome-project",
+  "version": "1.0.0",
+  "description": "A simple hello world application",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  },
+  "keywords": ["hello", "world"],
+  "author": "You",
+  "license": "MIT"
+}
