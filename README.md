@@ -1,11 +1,11 @@
-# My Awsome Project
+# My Awesome Project
 
 A simple hello world application to learn git and GitHub.
 
 ## Features
 - Simple and clean
 - Easy to understand
-- Prefect for beginners
+- Perfect for beginners
 
 ## How to run
 ```bash
@@ -13,5 +13,5 @@ npm install
 npm start
 ```
 
-## Autor
+## Author
 Created with ❤️
